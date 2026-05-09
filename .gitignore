@@ -1,0 +1,13 @@
+.env
+.env
+logs/
+*.wav
+__pycache__/
+*.pyc
+*.bak.*
+*.before-*
+assistant.working-core/
+.venv/
+*.working-*
+*.bak
+*.bak-*
