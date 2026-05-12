@@ -11,3 +11,14 @@ assistant.working-core/
 *.working-*
 *.bak
 *.bak-*
+
+# local backups / snapshots
+backups/
+snapshots/
+
+# generated runtime audio
+input.wav
+reply.wav
+reply-padded.wav
+silence.wav
+wake-pad.wav
