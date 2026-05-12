@@ -96,6 +96,48 @@ def detect_intent(text: str) -> str:
     ]):
         return "ALL_LIGHTS_OFF"
 
+    if "phòng ngủ" in t and any(p in t for p in [
+        "bật đèn",
+        "mở đèn",
+        "bật",
+        "mở",
+    ]):
+        return "BEDROOM_LIGHTS_ON"
+
+    if "phòng ngủ" in t and any(p in t for p in [
+        "tắt đèn",
+        "tắt",
+    ]):
+        return "BEDROOM_LIGHTS_OFF"
+
+    if "phòng khách" in t and any(p in t for p in [
+        "bật đèn",
+        "mở đèn",
+        "bật",
+        "mở",
+    ]):
+        return "LIVING_ROOM_LIGHTS_ON"
+
+    if "phòng khách" in t and any(p in t for p in [
+        "tắt đèn",
+        "tắt",
+    ]):
+        return "LIVING_ROOM_LIGHTS_OFF"
+
+    if any(p in t for p in [
+        "bật tất cả đèn",
+        "mở tất cả đèn",
+        "bật hết đèn",
+        "mở hết đèn",
+    ]):
+        return "ALL_LIGHTS_ON"
+
+    if any(p in t for p in [
+        "tắt tất cả đèn",
+        "tắt hết đèn",
+    ]):
+        return "ALL_LIGHTS_OFF"
+
     if "bedroom" in t and any(p in t for p in [
         "turn on",
         "light on",
@@ -147,6 +189,24 @@ def detect_intent(text: str) -> str:
         "make me laugh",
     ]):
         return "JOKE_QUERY"
+
+    if any(p in t for p in [
+        "mấy giờ rồi",
+        "bây giờ là mấy giờ",
+    ]):
+        return "TIME_QUERY"
+
+    if any(p in t for p in [
+        "hôm nay là ngày gì",
+        "hôm nay ngày mấy",
+    ]):
+        return "TODAY_QUERY"
+
+    if any(p in t for p in [
+        "ngày mai là ngày gì",
+        "ngày mai ngày mấy",
+    ]):
+        return "TOMORROW_QUERY"
 
     if "time" in t and any(word in t for word in [
         "what",
