@@ -3,5 +3,4 @@ scipy
 pyaudio
 openwakeword
 webrtcvad
-
-setuptools
+setuptools<81
