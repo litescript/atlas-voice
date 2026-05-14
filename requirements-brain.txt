@@ -1,0 +1,11 @@
+numpy
+scipy
+pyaudio
+webrtcvad
+openwakeword
+faster-whisper
+fastapi
+uvicorn
+python-multipart
+requests
+setuptools<81
